@@ -28,6 +28,13 @@ const ARTICLES_CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vRWK0I
 
 const BOOKS = [
   {
+    title: "Rave",
+    author: "Rainald Goetz",
+    isbn: "1913097196",
+    link: "https://fitzcarraldoeditions.com/books/rave/",
+    blurb: "I got this book for free from a law student who was moving out of her apartment and selling me a yoga mat. I had seen it once before at John Sandoe Books in London two and a half years ago, and so felt the need to read it having run into it once again. I also love Fitzcarraldo editions."
+  },
+  {
     title: "In the Bubble: Designing in a Complex World",
     author: "John Thackara",
     isbn: "9780262701150",
